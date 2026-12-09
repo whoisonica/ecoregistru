@@ -409,7 +409,7 @@ public class CardPaymentService {
         String phone = company != null && !isBlank(company.getContactPhone()) ? company.getContactPhone() : "0000000000";
         String person = company != null && !isBlank(company.getContactName()) ? company.getContactName() : client;
         String email = BillingRunService.recipient(s);
-        return new NetopiaClient.Billing(email == null ? "contact@wastehouse.ro" : email, phone, person, client,
+        return new NetopiaClient.Billing(email == null ? "contact@eco360.ro" : email, phone, person, client,
                 nullToEmpty(s.getBillingCity()), nullToEmpty(s.getBillingCounty()), nullToEmpty(s.getBillingAddress()));
     }
 

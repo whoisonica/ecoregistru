@@ -67,7 +67,7 @@ class AccountRequestNoticeIT {
         Mockito.verify(mailSender).send(captor.capture());
         MimeMessage message = captor.getValue();
         assertThat(message.getRecipients(Message.RecipientType.TO)).extracting(Object::toString)
-                .containsExactly("contact@wastehouse.ro");
+                .containsExactly("contact@eco360.ro");
         assertThat(message.getSubject()).contains("Tamplaria Noua SRL");
     }
 

@@ -30,6 +30,10 @@
  * semnat) și 12.2 (taxa de implementare sau de pornire, numai la abonamentele care o au); completare, facturarea anuală: 11.2, 12.1,
  * 12.2 (anul facturat nu se restituie, contul rămâne activ până la capătul lui). Validat de jurist (proprietarul,
  * 05.10.2026); publicat pe 05.10.2026, cu `LEGAL_DATE` pe ziua deployului. Tot 17 capitole.
+ *
+ * <p>09.12.2026, numai date de contact (se renunță la wastehouse.ro): adresa de contact e contact@eco360.ro, aplicația
+ * e pe app.eco360.ro, site-ul de prezentare e eco360.ro, iar cyber_Folks găzduiește și fișierele aplicației web (în
+ * politică, „Cui transmitem”). Nicio obligație nu se schimbă, deci `LEGAL_DATE` rămâne. Proba: `contact.test.ts`.
  */
 
 /** Ce poate să conțină un capitol. Cât ne trebuie ca să scriem exact documentele astea, nimic mai mult. */
@@ -79,8 +83,8 @@ export const TERMS: LegalDoc = {
       id: "cine-ofera-serviciul",
       heading: "1. Cine oferă serviciul",
       blocks: [
-        { kind: "p", text: "**WasteHouse** (app.wastehouse.ro) este o aplicație pusă la dispoziție de " + COMPANY },
-        { kind: "p", text: "Contact: **contact@wastehouse.ro**." },
+        { kind: "p", text: "**WasteHouse** (app.eco360.ro) este o aplicație pusă la dispoziție de " + COMPANY },
+        { kind: "p", text: "Contact: **contact@eco360.ro**." },
       ],
     },
     {
@@ -144,7 +148,7 @@ export const TERMS: LegalDoc = {
             "înlocuiesc urmărirea termenelor de către dumneavoastră. Puteți adăuga și **termene proprii** (de " +
             "exemplu o măsurătoare periodică); pe acestea le stabiliți dumneavoastră, iar aplicația doar vă " +
             "amintește de ele. Evidența pe care o țineți deja în fișiere " +
-            "Excel o aducem noi în aplicație, dacă ne-o trimiteți la contact@wastehouse.ro în formatul acceptat.",
+            "Excel o aducem noi în aplicație, dacă ne-o trimiteți la contact@eco360.ro în formatul acceptat.",
         },
       ],
     },
@@ -359,7 +363,7 @@ export const TERMS: LegalDoc = {
           kind: "p",
           text:
             "**12.1.** Puteți opri abonamentul oricând, cu **preaviz de o lună**, din contract sau printr-un " +
-            "e-mail la contact@wastehouse.ro trimis de la adresa de facturare. Ultima perioadă facturată (o lună sau, la " +
+            "e-mail la contact@eco360.ro trimis de la adresa de facturare. Ultima perioadă facturată (o lună sau, la " +
             "facturarea anuală, un an) e cea în care cade ziua de peste o lună de la cerere. Fără angajament, nu există termen minim și nici " +
             "penalitate de oprire. Angajamentul de 12 luni (contract art. 4.3) se poate alege numai la contul de " +
             "consultant: taxa de pornire nu se plătește la început; dacă ultima perioadă facturată se încheie " +
@@ -473,7 +477,7 @@ export const TERMS: LegalDoc = {
         {
           kind: "p",
           text:
-            "Pentru orice întrebare despre acești termeni: **contact@wastehouse.ro**, sau ONSIA S.R.L., sat " +
+            "Pentru orice întrebare despre acești termeni: **contact@eco360.ro**, sau ONSIA S.R.L., sat " +
             "Sântandrei, comuna Sântandrei, Str. Făcliei nr. 79, județul Bihor.",
         },
       ],
@@ -493,7 +497,7 @@ export const PRIVACY: LegalDoc = {
         {
           kind: "p",
           text:
-            "**Contact pentru orice chestiune privind datele personale:** **contact@wastehouse.ro**.",
+            "**Contact pentru orice chestiune privind datele personale:** **contact@eco360.ro**.",
         },
         {
           kind: "p",
@@ -629,7 +633,7 @@ export const PRIVACY: LegalDoc = {
             ["**Heroku (Salesforce)**", "Găzduirea aplicației și baza de date", "**Uniunea Europeană**"],
             ["**Sentry**", "Rapoarte de eroare", "**Uniunea Europeană** (Germania)"],
             ["**Brevo**", "Trimiterea e-mailurilor automate ale aplicației", "**Uniunea Europeană**"],
-            ["**cyber_Folks**", "Căsuța contact@wastehouse.ro și site-ul wastehouse.ro", "**România**"],
+            ["**cyber_Folks**", "Căsuța contact@eco360.ro, site-ul eco360.ro și fișierele aplicației web", "**România**"],
             ["**Cloudinary**", "Fișierele atașate în aplicație", "**Statele Unite**"],
             ["**FGO**", "Emiterea facturilor abonamentului și transmiterea lor în RO e-Factura", "**România**"],
             ["**NETOPIA Payments**", "Plata cu cardul: pagina de plată, salvarea cardului, debitarea facturilor", "**România**"],
@@ -686,7 +690,7 @@ export const PRIVACY: LegalDoc = {
           text:
             "**Nu folosim cookie-uri de urmărire, nu avem instrumente de analiză a traficului și nu avem " +
             "publicitate.** De aceea nu vedeți la noi o casetă de consimțământ pentru cookie-uri: n-am pus nimic " +
-            "pentru care să fie nevoie de ea. Site-ul de prezentare wastehouse.ro nu pune niciun cookie, nu scrie " +
+            "pentru care să fie nevoie de ea. Site-ul de prezentare eco360.ro nu pune niciun cookie, nu scrie " +
             "nimic în browser și nu încarcă nimic de la terți, nici măcar fonturile.",
         },
         {
@@ -775,7 +779,7 @@ export const PRIVACY: LegalDoc = {
         {
           kind: "p",
           text:
-            "**Cum le exercitați:** scrieți la **contact@wastehouse.ro**. Răspundem în **cel mult o lună** de la " +
+            "**Cum le exercitați:** scrieți la **contact@eco360.ro**. Răspundem în **cel mult o lună** de la " +
             "primirea cererii. Dacă cererea e complexă, termenul se poate prelungi cu două luni, și vă anunțăm " +
             "în prima lună de ce.",
         },

@@ -797,7 +797,7 @@ export const strings = {
       // rubricile). Persoana desemnată nu mai e în pas din 29.09.2026: o completăm noi, la „Client nou”.
       companyHintDone: "Adresa și codul CAEN sunt completate. Se tipăresc pe evidența centralizată.",
       companyHintMissing: "Lipsesc: {fields}. Se tipăresc pe evidența centralizată; necompletate, rubricile ies goale.",
-      companyHintAskUs: "Scrie-ne la contact@wastehouse.ro și le completăm.",
+      companyHintAskUs: "Scrie-ne la contact@eco360.ro și le completăm.",
       companyHintClients: "Le completezi din Clienți.",
       companyCta: "Vezi datele",
       companyClientsCta: "Deschide Clienți",
@@ -813,7 +813,7 @@ export const strings = {
       partnerCta: "Deschide Parteneri",
       movement: "Înregistrează prima mișcare",
       movementHint: "Evidența și anexele se construiesc din mișcări.",
-      importHintSendUs: "Dacă ții deja evidența într-un tabel Excel, trimite-ne-o la contact@wastehouse.ro și o aducem noi în aplicație.",
+      importHintSendUs: "Dacă ții deja evidența într-un tabel Excel, trimite-ne-o la contact@eco360.ro și o aducem noi în aplicație.",
       importHintPlatform: "Evidența din Excel a clientului se aduce din import.",
       movementCta: "Adaugă",
       importCta: "Importă din Excel",
@@ -3096,7 +3096,7 @@ export const strings = {
     methodSaved: "Salvat.",
     methodError: "Alegerea nu a putut fi salvată.",
     savedCard: "Card salvat: {pan}, expiră {expiry}",
-    otherPlan: "Vrei alt pachet? Scrie-ne pe contact@wastehouse.ro.",
+    otherPlan: "Vrei alt pachet? Scrie-ne pe contact@eco360.ro.",
     // Datele de facturare
     billingData: "Date de facturare",
     billingDataHint: "Le folosim pe următoarele facturi. Cele deja emise rămân cum sunt.",
@@ -3106,7 +3106,7 @@ export const strings = {
     billingMissing: "Lipsesc județul, localitatea sau adresa: fără ele factura nu se poate emite.",
     editBilling: "Schimbă",
     editBillingTitle: "Datele de facturare",
-    editBillingDescription: "Denumirea și CUI-ul vin de la ANAF și intră în e-Factura, deci nu se schimbă de aici. Pentru ele, scrie-ne pe contact@wastehouse.ro.",
+    editBillingDescription: "Denumirea și CUI-ul vin de la ANAF și intră în e-Factura, deci nu se schimbă de aici. Pentru ele, scrie-ne pe contact@eco360.ro.",
     billingEmailLabel: "Emailul pe care vin facturile",
     billingEmailHint: "De obicei al contabilului. Pe el trimitem și mementourile de plată.",
     billingEmailChangedHint: "Anunțăm și adresa veche că facturile vin de acum pe cea nouă.",
@@ -4342,7 +4342,7 @@ export const strings = {
     contents: "Cuprins",
     termsLink: "Termeni și condiții",
     privacyLink: "Confidențialitate",
-    contactEmail: "contact@wastehouse.ro",
+    contactEmail: "contact@eco360.ro",
     copyright: "© 2026 ONSIA S.R.L. · CUI 51779887",
     // Sub butonul de trimitere al cererii de cont. Nu e casetă de bifat: cererea nu deschide un
     // cont, iar acceptarea propriu-zisă se face la semnarea contractului (cap. 2 din termeni).

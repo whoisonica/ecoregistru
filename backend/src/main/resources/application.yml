@@ -41,7 +41,7 @@ spring:
   mail:
     protocol: smtp
     port: ${MAIL_PORT:587}
-    host: ${MAIL_HOST:mail.wastehouse.ro}
+    host: ${MAIL_HOST:smtp-relay.brevo.com}
     username: ${MAIL_USERNAME:}
     password: ${MAIL_PASSWORD:}
     default-encoding: UTF-8
@@ -77,10 +77,10 @@ app:
     # al doilea client (domeniu propriu, aplicație mobilă). Vezi `CorsConfig`.
     allowed-origins: ${CORS_ALLOWED_ORIGINS:${FRONTEND_BASE_URL:http://localhost:5173}}
   mail:
-    from: ${MAIL_FROM:contact@wastehouse.ro}
+    from: ${MAIL_FROM:contact@eco360.ro}
     # Unde află platforma de o cerere de cont nouă (A3). Implicit cutia de trimitere; niciodată o
     # adresă personală în repo — monorepo-ul e public.
-    platform-inbox: ${MAIL_PLATFORM_INBOX:${MAIL_FROM:contact@wastehouse.ro}}
+    platform-inbox: ${MAIL_PLATFORM_INBOX:${MAIL_FROM:contact@eco360.ro}}
   jwt:
     # Base64-encoded HMAC secret. MUST be set in every environment.
     secret: ${JWT_SECRET:}

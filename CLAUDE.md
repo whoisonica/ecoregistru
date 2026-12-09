@@ -1,8 +1,9 @@
 # Reguli pentru sesiunile de lucru pe eco360
 
 *Aplicația se cheamă eco360 din 14.10.2026 (mereu cu litere mici; „ECO360” doar în etichetele cu majuscule), ca parte a
-mărcii WasteHouse. Numele de cod și infrastructura rămân `ecoregistru` (pachetul Java, Heroku, repo-ul), iar landingul
-rămâne wastehouse.ro.*
+mărcii WasteHouse. Numele de cod și infrastructura rămân `ecoregistru` (pachetul Java, Heroku, repo-ul). Din 09.12.2026
+se renunță la wastehouse.ro: landingul e eco360.ro, contactul contact@eco360.ro, iar aplicația web (app.eco360.ro) e
+servită de cPanel cyber_Folks, nu de Heroku; API-ul și baza rămân pe Heroku, API-ul pe un dyno Eco.*
 
 - **Interfața urmează direcția „Cântar”: [`docs/stil-interfata.md`](docs/stil-interfata.md).** Panou cu taste în culorile logoului eco360,
   pagină albă, IBM Plex Sans + Mono, colțuri mici, nicio umbră, stări ca LED (pătrățel + cuvânt), pubela pe codul de
