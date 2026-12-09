@@ -35,6 +35,10 @@ servită de cPanel cyber_Folks, nu de Heroku; API-ul și baza rămân pe Heroku,
   Două ramuri construite în paralel nu iau același număr (27.09.2026: `V74` depozitul, `V75` telefonul).
 - Deployul pe Heroku: `scripts/deploy-split.sh backend|frontend|both [--ref <commit>] [--push]`, după ce `main` și
   `deploy/heroku-split` sunt împinse; cu `--push` refuză dacă CI-ul lui `--ref` nu e verde.
+  **Din 09.12.2026 frontendul NU se mai publică prin Heroku:** app.eco360.ro e servit de cPanel cyber_Folks
+  (`/home/ecoro/app.eco360.ro`). După `deploy-split.sh frontend --push` (care ține `ferepo` la zi), build-ul cu
+  `VITE_API_BASE_URL`/`VITE_SENTRY_DSN` de producție se urcă în cPanel și se verifică cu `cmp` pe fișierele servite;
+  procedura e în `ecoregistru-docs/docs/prompt-continuare.md`, „GIT ŞI DEPLOY”.
 - Backend: cifrele de teste se citesc din `backend/build/test-results/test/*.xml`, după `./gradlew cleanTest test`.
 - Cod, comentarii tehnice și commituri în engleză sau română, ca fișierul atins; interfața în română.
 - Notele interne (starea la zi, deploy, todo) sunt în repo-ul privat `ecoregistru-docs`, la `docs/prompt-continuare.md`.
