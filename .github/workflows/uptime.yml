@@ -51,7 +51,15 @@ jobs:
       - name: Aplicația web — app.eco360.ro
         run: |
           html=$(curl -fsS --retry 2 --retry-delay 20 --retry-all-errors -m 20 https://app.eco360.ro/)
-          grep -q '/assets/index-' <<< "$html" || { echo "pagina nu încarcă bundle-ul"; exit 1; }
+          if grep -q '/assets/index-' <<< "$html"; then exit 0; fi
+          # Protecția anti-bot a găzduirii (cPanel) dă unor IP-uri GitHub pagina „One moment, please...” cu 200, în
+          # locul aplicației (proba din 18.12.2026: 4 din 12 mașini). Nu e o cădere: avertisment, nu eșec; starea
+          # reală o spune UptimeRobot.
+          if grep -q '<title>One moment, please' <<< "$html"; then
+            echo "::warning::găzduirea a răspuns cu verificarea anti-bot, nu cu aplicația: rularea asta nu dovedește nimic"
+            exit 0
+          fi
+          echo "pagina nu încarcă bundle-ul; a venit:"; head -c 600 <<< "$html"; exit 1
 
       - name: Landingul — eco360.ro
         run: curl -fsS --retry 2 --retry-delay 20 --retry-all-errors -m 20 -o /dev/null https://eco360.ro/
